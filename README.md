@@ -1,30 +1,31 @@
 # SIMPATIK for Website
 
-Frontend demo website publik SMP Islam Al-Wasi'.
+Website publik SMP Islam Al-Wasi'.
 
-## Status
-- Mode: DEMO / pratinjau desain.
-- Konten contoh diberi label DEMO dan belum menjadi publikasi resmi.
-- Data identitas sekolah yang sudah diverifikasi digunakan untuk nama sekolah, NPSN, alamat, telepon, dan email.
-- Foto yang digunakan saat ini adalah foto ilustrasi dari Unsplash, bukan dokumentasi sekolah.
-- Belum terhubung ke Supabase dan belum memiliki CMS.
+## Informasi
+- Domain: https://portal.smpialwasi-maros.sch.id
+- Nama sekolah: SMP Islam Al-Wasi'
+- NPSN: 40300223
+- Alamat: Kuri Lompo, Desa Nisombalia, Kecamatan Marusu, Kabupaten Maros, Sulawesi Selatan.
+- Tahun ajaran aktif: 2026/2027
 
-## Pages
-- `index.html`: Beranda.
-- `profil.html`: Profil Sekolah (sebagian konten masih demo).\n- `berita.html`: Berita & Pengumuman (konten demo).\n- `akademik.html`: Akademik dan program (konten demo).\n- `galeri.html`: Galeri foto ilustrasi.\n- `prestasi.html`: Prestasi (konten demo).\n- `spmb.html`: Informasi SPMB dan tautan layanan pendaftaran.\n- `kontak.html`: Kontak dan formulir demo berbasis email.
+## Halaman
+- Beranda
+- Profil sekolah
+- Akademik
+- Berita & pengumuman
+- Galeri dokumentasi
+- Prestasi
+- SPMB
+- Kontak
 
-## Run locally
-Buka `index.html` melalui static server, misalnya:
-```bash
-python -m http.server 8000
-```
-Lalu buka `http://localhost:8000`.
+## Aset
+Foto pada galeri berasal dari file dokumentasi yang diunggah ke repository. File gambar desain PNG belum digunakan sebagai logo karena identitas visualnya belum diverifikasi.
 
-## Next implementation stages
-1. Verifikasi seluruh data demo dengan pihak sekolah.
-2. Halaman Berita, Akademik, Galeri, Prestasi, SPMB, dan Kontak sudah dibuat sebagai pratinjau demo.
-3. Integrasikan CMS admin ke SIMPATIK Utama setelah audit akses admin dan keamanan database diselesaikan.
-4. Rancang tabel website dan kebijakan RLS terpisah setelah audit keamanan disetujui.
-5. Aktifkan hosting produksi setelah pengujian dan penetapan domain.
+## Catatan konten
+Website menggunakan informasi identitas sekolah yang tersedia pada pengaturan sekolah Supabase. Pengumuman publik belum memiliki entri berstatus terbit saat audit. Karena itu, halaman berita dan prestasi menampilkan keadaan kosong yang jujur, bukan konten contoh. Informasi akademik rinci, visi-misi, sejarah, jadwal dan persyaratan SPMB tidak direka.
 
-Jangan masukkan data pribadi siswa ke website publik.
+Website ini belum dihubungkan ke Supabase dari browser. Tidak ada perubahan skema, data, atau kebijakan RLS dalam pekerjaan ini.
+
+## Deploy
+GitHub Pages melalui workflow `.github/workflows/deploy.yml`.
