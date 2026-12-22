@@ -14,3 +14,14 @@
 .hero-copy h1{min-height:0}
 .hero-copy>p{min-height:0}
 @media(max-width:800px){.hero-grid{padding-top:18px;padding-bottom:24px}.hero-visual{height:clamp(210px,58vw,340px);border-radius:20px;margin:0}.hero-copy{padding:24px 0 8px}}
+
+/* Latar halaman putih polos */
+body,
+.hero,
+.welcome-section,
+.gallery-section,
+.page-hero,
+.vision-section,
+.soft-section {
+  background: #fff;
+}
