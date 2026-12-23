@@ -67,7 +67,22 @@ body,
 .hero-shortcut-arrow{font-size:15px;line-height:1;flex:none}
 .hero-shortcut-spmb .hero-shortcut-arrow{color:#fff}
 .hero-shortcut-profile .hero-shortcut-arrow{color:var(--ink)}
-.hero-copy{order:2}
+.hero-description{
+  order:2;
+  width:100%;
+  max-width:900px;
+  display:grid;
+  gap:10px;
+  margin:18px 0 0;
+}
+.hero-description p{
+  margin:0;
+  color:#566b64;
+  font-size:13px;
+  line-height:1.7;
+  text-align:justify;
+}
+.hero-copy{order:3}
 .hero-copy .hero-actions{display:none}
 @media(max-width:800px){
   .hero-shortcuts{gap:7px;margin-top:9px}
