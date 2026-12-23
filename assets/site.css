@@ -54,8 +54,8 @@ body,
 }
 .hero-shortcut:hover{filter:brightness(.96)}
 .hero-shortcut-spmb{
-  border-color:var(--green);
-  background:var(--green);
+  border-color:var(--green2);
+  background:var(--green2);
   color:#fff;
 }
 .hero-shortcut-profile{
