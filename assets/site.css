@@ -82,8 +82,10 @@ body,
   line-height:1.7;
   text-align:justify;
 }
-.hero-copy{order:3}
+.hero-profile-shortcut{order:3;margin-top:10px}
+.hero-copy{order:4}
 .hero-copy .hero-actions{display:none}
+.hero-visual .slider-controls{position:absolute;z-index:2;left:14px;bottom:14px;margin:0}
 @media(max-width:800px){
   .hero-shortcuts{gap:7px;margin-top:9px}
   .hero-shortcut{gap:7px;padding:7px 9px;border-radius:9px}
