@@ -96,3 +96,9 @@ body,
 /* Footer beranda: hanya kontak dan hak cipta */
 .footer#kontak .footer-grid{grid-template-columns:1fr}
 .footer#kontak .footer-bottom{justify-content:flex-start}
+
+/* Perataan teks pada seluruh konten halaman Profil Sekolah */
+.profile-page main p,
+.profile-page .vision-grid li {
+  text-align: justify;
+}
