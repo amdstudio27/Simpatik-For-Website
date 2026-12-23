@@ -92,3 +92,7 @@ body,
   .hero-shortcut strong{font-size:14px}
   .hero-shortcut-arrow{font-size:14px}
 }
+
+/* Footer beranda: hanya kontak dan hak cipta */
+.footer#kontak .footer-grid{grid-template-columns:1fr}
+.footer#kontak .footer-bottom{justify-content:flex-start}
