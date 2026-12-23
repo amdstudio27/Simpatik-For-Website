@@ -4,58 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#075b43">
-  <meta name="description" content="Selamat datang di website resmi SMP Islam Al-Wasi’.">
-  <title>Selamat Datang — SMP Islam Al-Wasi’</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css">
+  <meta name="description" content="Pratinjau website SMP Islam Al-Wasi'. Berilmu, Berakhlak, Berprestasi.">
+  <title>SMP Islam Al-Wasi' — Berilmu, Berakhlak, Berprestasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/site.js"></script>
 </head>
-<body class="welcome-page">
+<body>
 <header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="index.html" aria-label="SMP Islam Al-Wasi’ — Selamat Datang">
-      <img class="brand-logo" src="assets/Desain_tanpa_judul_20261001_222428_0000_c3498c47.png" alt="Logo SMP Islam Al-Wasi’">
-      <span class="brand-copy"><strong>Portal SMP Islam Al-Wasi’</strong><small>Qur’ani, Ramah Anak dan Berkarakter</small></span>
-    </a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">☰</button>
-    <nav id="main-nav" class="main-nav" aria-label="Navigasi utama">
-      <a class="active" href="index.html">Selamat Datang</a>
-      <a href="profil.html">Kenali Lebih Dekat</a>
-      <a href="berita.html">Berita</a>
-    </nav>
-  </div>
-</header>
-<main>
-  <section class="hero">
-    <div class="hero-wash"></div>
-    <div class="container hero-grid">
-      <div class="hero-visual">
-        <img class="hero-photo" src="assets/Selamat%20Datang%20di_20261223_090733_0000.png" alt="Suasana belajar siswa SMP Islam Al-Wasi’">
-        <div class="slider-controls">
-          <button data-slide="prev" aria-label="Slide sebelumnya">‹</button>
-          <button data-slide="next" aria-label="Slide berikutnya">›</button>
-          <span class="slide-dots"><i class="selected"></i><i></i><i></i></span>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="SMP Islam Al-Wasi' Beranda">
+        <img class="brand-logo" src="assets/Desain_tanpa_judul_20261001_222428_0000_c3498c47.png" alt="Logo SMP Islam Al-Wasi’"><span class="brand-copy"><strong>Portal SMP Islam Al-Wasi'</strong><small>Qur'ani, Ramah Anak dan Berkarakter</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="profil.html">Profil Sekolah</a>
+        <a href="akademik.html">Akademik⌄</a>
+        <a href="profil.html#guru">Guru &amp; GTK</a>
+        <a href="berita.html">Berita &amp; Pengumuman</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="spmb.html">SPMB⌄</a>
+        <a href="kontak.html">Kontak</a>
+        <a class="nav-cta" href="spmb.html"> <span>♧</span> PPDB / SPMB</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-wash"></div>
+      <div class="container hero-grid">
+        <div class="hero-visual">
+          <img class="hero-photo" src="assets/Selamat%20Datang%20di_20261223_090733_0000.png" alt="Suasana belajar siswa di sekolah">
+          <div class="slider-controls"><button data-slide="prev" aria-label="Slide sebelumnya">‹</button><button data-slide="next" aria-label="Slide berikutnya">›</button><span class="slide-dots"><i class="selected"></i><i></i><i></i></span></div>
+        </div>
+        <div class="hero-shortcuts" aria-label="Akses pendaftaran">
+          <a class="hero-shortcut hero-shortcut-spmb" href="spmb.html">
+            <strong>Daftar SPMB</strong>
+            <span class="hero-shortcut-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="hero-description" aria-label="Deskripsi SMP Islam Al-Wasi’">
+          <p>Sekolah Qur’ani yang ramah anak dan berkarakter, menghadirkan lingkungan pendidikan yang nyaman, aman, dan menyenangkan untuk tumbuh dan belajar.</p>
+        </div>
+        <a class="hero-shortcut hero-shortcut-profile hero-profile-shortcut" href="#school-photo">
+          <strong>Kenali Lebih Dekat</strong>
+          <span class="hero-shortcut-arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="hero-copy">
+          <div class="hero-actions"><a class="btn btn-primary" href="profil.html">▤ &nbsp; Profil Sekolah <b>→</b></a><a class="btn btn-outline" href="#spmb">Informasi SPMB <b>→</b></a></div>
         </div>
       </div>
-      <div class="hero-shortcuts" aria-label="Akses cepat">
-        <a class="hero-shortcut hero-shortcut-spmb" href="spmb.html"><strong>Daftar SPMB</strong><span class="hero-shortcut-arrow" aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="strengths container" aria-label="Keunggulan sekolah">
+      <article><span class="strength-icon green">♧</span><div><b>Sekolah Islami</b><small>Membangun karakter dan akhlak mulia.</small></div></article>
+      <article><span class="strength-icon mint">▤</span><div><b>Pendidikan Berkualitas</b><small>Pembelajaran aktif dan bermakna.</small></div></article>
+      <article><span class="strength-icon gold">🏆</span><div><b>Prestasi</b><small>Mengembangkan potensi setiap siswa.</small></div></article>
+      <article><span class="strength-icon teal">♙</span><div><b>Lingkungan Nyaman</b><small>Ruang tumbuh yang aman dan positif.</small></div></article>
+    </section>
+
+    <section class="welcome-section section-space" id="welcome">
+      <div class="container welcome-grid">
+        <div class="school-photo-wrap" id="school-photo"><img src="assets/unnamed.webp" alt="Gedung SMP Islam Al-Wasi’"></div>
+        <div class="welcome-copy"><span class="section-kicker">SELAMAT DATANG</span><h2>Mengenal Lebih Dekat <em>SMP Islam Al-Wasi’</em></h2><p>SMP Islam Al-Wasi’ berkomitmen menghadirkan pendidikan yang memadukan pembelajaran agama, pembinaan Al-Qur’an dan ibadah, lingkungan belajar yang ramah anak, serta pengembangan karakter dan prestasi peserta didik melalui 10 program unggulan:</p><ol class="welcome-program-list"><li>Pembelajaran Agama yang Lebih Mendalam</li><li>Tahsin Al-Qur’an</li><li>Tahfiz Al-Qur’an</li><li>Penguatan Bacaan Salat</li><li>Pembiasaan Ibadah</li><li>Lingkungan Ramah Anak</li><li>Pendampingan Guru Wali</li><li>Pembelajaran Digital</li><li>Pendidikan Karakter</li><li>Pengembangan Prestasi</li></ol></div>
+        <div class="news-preview" id="berita"><div class="section-heading"><div><span class="section-kicker">KABAR TERBARU</span><h2>Berita &amp; Kegiatan</h2></div><a href="berita.html">Lihat Semua →</a></div>
+          <div class="news-grid">
+            <article class="news-card"><div class="news-image"><img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=600&q=80" alt="Kegiatan siswa"><span class="date-box">05<small>DES</small></span><span class="demo-chip">DEMO</span></div><div class="news-body"><small>Kegiatan Sekolah</small><h3>Semangat Belajar dan Kebersamaan Siswa</h3><p>Contoh berita kegiatan sekolah untuk pratinjau tampilan.</p><a href="berita.html">Baca Selengkapnya →</a></div></article>
+            <article class="news-card"><div class="news-image"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Pembelajaran di kelas"><span class="date-box">28<small>NOV</small></span><span class="demo-chip">DEMO</span></div><div class="news-body"><small>Akademik</small><h3>Belajar Aktif, Kreatif, dan Kolaboratif</h3><p>Contoh berita akademik untuk pratinjau tampilan.</p><a href="#berita">Baca Selengkapnya →</a></div></article>
+            <article class="news-card"><div class="news-image"><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=600&q=80" alt="Kegiatan olahraga"><span class="date-box">15<small>NOV</small></span><span class="demo-chip">DEMO</span></div><div class="news-body"><small>Prestasi &amp; Minat Bakat</small><h3>Mengembangkan Potensi dan Bakat Peserta Didik</h3><p>Contoh berita prestasi untuk pratinjau tampilan.</p><a href="#berita">Baca Selengkapnya →</a></div></article>
+          </div>
+        </div>
       </div>
-      <div class="hero-description" aria-label="Sambutan singkat">
-        <p>Sekolah Qur’ani yang ramah anak dan berkarakter, menghadirkan lingkungan pendidikan yang nyaman, aman, dan menyenangkan untuk tumbuh dan belajar.</p>
+    </section>
+
+  </main>
+  <footer id="kontak" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-contact">
+        <h3>Hubungi Kami</h3>
+        <a href="tel:+6285241545110">0852 4154 5110</a>
+        <a href="mailto:info@smpialwasi-maros.sch.id">info@smpialwasi-maros.sch.id</a>
+        <span>Jl. Pattene, Dusun Kuri Lompo, Desa Nisombalia, Kec. Marusu, Kab. Maros</span>
       </div>
-      <a class="hero-shortcut hero-shortcut-profile hero-profile-shortcut" href="profil.html"><strong>Kenali Lebih Dekat</strong><span class="hero-shortcut-arrow" aria-hidden="true">→</span></a>
     </div>
-  </section>
-</main>
-<footer id="kontak" class="footer">
-  <div class="container footer-grid"><div class="footer-contact">
-    <h3>Hubungi Kami</h3>
-    <a href="tel:+6285241545110">0852 4154 5110</a>
-    <a href="mailto:info@smpialwasi-maros.sch.id">info@smpialwasi-maros.sch.id</a>
-    <span>Jl. Pattene, Dusun Kuri Lompo, Desa Nisombalia, Kec. Marusu, Kab. Maros</span>
-  </div></div>
-  <div class="container footer-bottom"><span>© <span data-year></span> SMP Islam Al-Wasi’. Hak cipta dilindungi.</span></div>
-</footer>
+    <div class="container footer-bottom">
+      <span>© <span data-year></span> SMP Islam Al-Wasi’. Hak cipta dilindungi.</span>
+    </div>
+  </footer>
 </body>
 </html>
