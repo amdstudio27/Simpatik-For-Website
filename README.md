@@ -4,14 +4,15 @@ Frontend demo website publik SMP Islam Al-Wasi'.
 
 ## Status
 - Mode: DEMO / pratinjau desain.
-- Konten contoh diberi label DEMO dan belum menjadi publikasi resmi.
+- Halaman non-berita masih memuat sebagian konten demo; artikel Hari Pramuka ke-65 Tahun 2026 sudah dipublikasikan sebagai berita sekolah.
 - Data identitas sekolah yang sudah diverifikasi digunakan untuk nama sekolah, NPSN, alamat, telepon, dan email.
-- Foto yang digunakan saat ini adalah foto ilustrasi dari Unsplash, bukan dokumentasi sekolah.
+- Artikel Hari Pramuka menggunakan empat foto dokumentasi sekolah yang diunggah ke folder `assets`; beberapa halaman lain masih menggunakan foto ilustrasi.
 - Belum terhubung ke Supabase dan belum memiliki CMS.
 
 ## Pages
-- `index.html`: Beranda.
-- `profil.html`: Profil Sekolah (sebagian konten masih demo).\n- `berita.html`: Berita & Pengumuman (konten demo).\n- `akademik.html`: Akademik dan program (konten demo).\n- `galeri.html`: Galeri foto ilustrasi.\n- `prestasi.html`: Prestasi (konten demo).\n- `spmb.html`: Informasi SPMB dan tautan layanan pendaftaran.\n- `kontak.html`: Kontak dan formulir demo berbasis email.
+- `index.html`: Beranda, termasuk berita terbaru.
+- `profil.html`: Profil Sekolah (sebagian konten masih demo).\n- `berita.html`: Daftar berita sekolah.
+- `berita-hari-pramuka-65-2026.html`: Artikel peringatan Hari Pramuka ke-65 Tahun 2026.\n- `akademik.html`: Akademik dan program (konten demo).\n- `galeri.html`: Galeri foto ilustrasi.\n- `prestasi.html`: Prestasi (konten demo).\n- `spmb.html`: Informasi SPMB dan tautan layanan pendaftaran.\n- `kontak.html`: Kontak dan formulir demo berbasis email.
 
 ## Run locally
 Buka `index.html` melalui static server, misalnya:
