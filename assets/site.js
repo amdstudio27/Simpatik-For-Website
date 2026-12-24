@@ -12,6 +12,15 @@ style.textContent+=`@media(max-width:800px){
 .btn,.nav-cta,.admission-card a,.news-body a,.section-heading>a,.contact-card input,.contact-card textarea,.contact-card label{font-size:14px!important}
 .eyebrow,.section-kicker,.brand-copy small,.strengths small,.admission-card small,.admission-card>span:not(.admission-icon),.admission-card label,.news-body>small,.date-box small,.demo-chip,.demo-label,.demo-note,.photo-tag,.content-meta,.breadcrumbs,.program-grid b,.footer-bottom,.topline{font-size:12px!important}
 }`;
+/* Rapatkan ruang kosong di HP */
+style.textContent+=`@media(max-width:800px){
+.page-hero{min-height:0!important;padding:24px 0 0!important}
+.page-hero .container{min-height:0!important;padding-top:0!important;padding-bottom:0!important}
+.section-space{padding:28px 0!important}
+.section-heading{margin-bottom:18px!important}
+.footer{margin-top:0!important;padding-top:28px!important}
+.footer-grid{padding-top:0!important;padding-bottom:20px!important}
+}`;
 /* Halaman awal: label penerimaan siswa baru, judul, garis pendek, tombol daftar */
 style.textContent+='.hero-copy .psb-label{display:flex;flex-direction:column;align-items:flex-start;gap:2px;background:#d9f2e4;color:var(--green);font-size:14px;font-weight:800;letter-spacing:.04em;padding:10px 14px;border-radius:10px}.hero-copy .psb-label strong{font-size:16px;font-weight:800}.hero-copy h1{min-height:4.5em}.hero-copy h1::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin-top:18px}.hero-copy>p{min-height:4.8em}.hero{touch-action:pan-y}@media(max-width:800px){.hero-copy h1{font-size:28px!important;letter-spacing:-1px!important}}';
 document.head.append(font,style);
