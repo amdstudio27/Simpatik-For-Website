@@ -4,10 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#075b43">
-  <meta name="description" content="Pratinjau website SMP Islam Al-Wasi'. Berilmu, Berakhlak, Berprestasi.">
+  <meta name="description" content="SPMB SMP Islam Al-Wasi' Maros: sekolah Qur'ani yang ramah anak dan berkarakter dengan 10 program unggulan.">
   <title>SMP Islam Al-Wasi' — Berilmu, Berakhlak, Berprestasi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/site.js"></script>
+  <style>
+    .lp{max-width:760px;margin:0 auto;padding:28px 20px}
+    .lp img.lp-photo{display:block;width:100%;height:auto;border-radius:18px}
+    .lp h1{font-size:30px;line-height:1.15;margin:20px 0 0;color:#12302a}
+    .lp h2{font-size:22px;line-height:1.2;margin:0 0 14px;color:#12302a}
+    .lp p{color:#52665f;line-height:1.7;margin:0}
+    .lp-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .lp-btn{display:block;text-align:center;padding:14px;border-radius:12px;font-weight:700;background:#075b43;color:#fff;text-decoration:none}
+    .lp-btn.alt{background:#f2c230;color:#12302a}
+    .lp-programs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .lp-programs li{background:#eef6f1;border-radius:14px;padding:14px;line-height:1.35;color:#12302a}
+    .lp-programs span{display:block;color:#52665f;font-size:13px;margin-top:6px}
+    .lp-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+    .lp-photos img{width:100%;height:130px;object-fit:cover;border-radius:14px}
+    .lp-band{background:#075b43;border-radius:22px;padding:24px}
+    .lp .lp-band h2{color:#fff}.lp .lp-band p{color:#d5e8e0}
+    .lp-band .lp-btn{background:#fff;color:#075b43}
+    .lp-stick{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+    @media(max-width:800px){body{padding-bottom:76px}}
+    @media(min-width:801px){.lp-stick{display:none}}
+  </style>
 </head>
 <body>
 <header class="site-header">
@@ -31,52 +52,61 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-wash"></div>
-      <div class="container hero-grid">
-        <div class="hero-visual">
-          <img class="hero-photo" src="assets/Selamat%20Datang%20di_20261223_090733_0000.png" alt="Suasana belajar siswa di sekolah">
-          <div class="slider-controls"><button data-slide="prev" aria-label="Slide sebelumnya">‹</button><button data-slide="next" aria-label="Slide berikutnya">›</button><span class="slide-dots"><i class="selected"></i><i></i><i></i></span></div>
-        </div>
-        <div class="hero-shortcuts" aria-label="Akses pendaftaran">
-          <a class="hero-shortcut hero-shortcut-spmb" href="spmb.html">
-            <strong>Daftar SPMB</strong>
-            <span class="hero-shortcut-arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-        <div class="hero-description" aria-label="Deskripsi SMP Islam Al-Wasi’">
-          <p>Sekolah Qur’ani yang ramah anak dan berkarakter, menghadirkan lingkungan pendidikan yang nyaman, aman, dan menyenangkan untuk tumbuh dan belajar.</p>
-        </div>
-        <a class="hero-shortcut hero-shortcut-profile hero-profile-shortcut" href="#school-photo">
-          <strong>Kenali Lebih Dekat</strong>
-          <span class="hero-shortcut-arrow" aria-hidden="true">→</span>
-        </a>
-        <div class="hero-copy">
-          <div class="hero-actions"><a class="btn btn-primary" href="profil.html">▤ &nbsp; Profil Sekolah <b>→</b></a><a class="btn btn-outline" href="#spmb">Informasi SPMB <b>→</b></a></div>
-        </div>
+    <section class="lp">
+      <img class="lp-photo" src="assets/Selamat%20Datang%20di_20261223_090733_0000.png" alt="Selamat datang di SMP Islam Al-Wasi’">
+      <h1>Daftarkan putra-putri Anda di sekolah Qur’ani yang ramah anak</h1>
+      <div class="lp-row"><a class="lp-btn" href="spmb.html">Daftar SPMB</a><a class="lp-btn alt" href="https://wa.me/6285241545110" target="_blank" rel="noopener">Tanya lewat WA</a></div>
+    </section>
+
+    <section class="lp" id="program">
+      <h2>10 program unggulan</h2>
+      <ol class="lp-programs">
+        <li><b>Agama lebih mendalam</b><span>Fondasi ilmu dan akidah</span></li>
+        <li><b>Tahsin Al-Qur’an</b><span>Membaca dengan benar</span></li>
+        <li><b>Tahfiz Al-Qur’an</b><span>Menghafal bertahap</span></li>
+        <li><b>Penguatan bacaan salat</b><span>Fasih dan paham</span></li>
+        <li><b>Pembiasaan ibadah</b><span>Jadi kebiasaan harian</span></li>
+        <li><b>Lingkungan ramah anak</b><span>Aman dan nyaman</span></li>
+        <li><b>Pendampingan guru wali</b><span>Didampingi secara dekat</span></li>
+        <li><b>Pembelajaran digital</b><span>SIMPATIK for Students</span></li>
+        <li><b>Pendidikan karakter</b><span>Senyum, salam, sapa, sopan, santun</span></li>
+        <li><b>Pengembangan prestasi</b><span>Sesuai minat dan bakat</span></li>
+      </ol>
+    </section>
+
+    <section class="lp" id="school-photo">
+      <img class="lp-photo" src="assets/unnamed.webp" alt="Gedung SMP Islam Al-Wasi’">
+      <h2 style="margin-top:20px">Mengapa Al-Wasi’?</h2>
+      <p>Pembelajaran agama dan umum berjalan bersama, dengan Al-Qur’an, ibadah, dan karakter dibiasakan di lingkungan yang ramah anak.</p>
+      <div class="lp-photos"><img src="assets/IMG_20261222_193125.jpg" alt="Pembelajaran di kelas"><img src="assets/IMG-20260814-WA0010.jpg" alt="Kegiatan Pramuka"></div>
+    </section>
+
+    <section class="lp" id="spmb">
+      <div class="lp-band">
+        <h2>Ingin mendaftar?</h2>
+        <p>Tanyakan jadwal, syarat, dan biaya pendaftaran langsung kepada sekolah.</p>
+        <div class="lp-row"><a class="lp-btn" href="spmb.html">Info SPMB</a><a class="lp-btn alt" href="https://wa.me/6285241545110" target="_blank" rel="noopener">Chat WA</a></div>
       </div>
     </section>
 
-    <section class="strengths container" aria-label="Keunggulan sekolah">
-      <article><span class="strength-icon green">♧</span><div><b>Sekolah Islami</b><small>Membangun karakter dan akhlak mulia.</small></div></article>
-      <article><span class="strength-icon mint">▤</span><div><b>Pendidikan Berkualitas</b><small>Pembelajaran aktif dan bermakna.</small></div></article>
-      <article><span class="strength-icon gold">🏆</span><div><b>Prestasi</b><small>Mengembangkan potensi setiap siswa.</small></div></article>
-      <article><span class="strength-icon teal">♙</span><div><b>Lingkungan Nyaman</b><small>Ruang tumbuh yang aman dan positif.</small></div></article>
+    <section class="lp">
+      <h2>Sambutan Kepala Sekolah</h2>
+      <p>Kami percaya setiap anak membawa potensi yang perlu dikenali, dijaga, dan ditumbuhkan. Mari bersama kami mendampingi mereka.</p>
+      <p style="margin-top:8px"><b>Yuli Purwani, S.Pi</b> · <a href="profil.html">Baca selengkapnya</a></p>
     </section>
 
-    <section class="welcome-section section-space" id="welcome">
-      <div class="container welcome-grid">
-        <div class="school-photo-wrap" id="school-photo"><img src="assets/unnamed.webp" alt="Gedung SMP Islam Al-Wasi’"></div>
-        <div class="welcome-copy"><h2>Mengenal Lebih Dekat <em>SMP Islam Al-Wasi’</em></h2><p>SMP Islam Al-Wasi’ berkomitmen menghadirkan pendidikan yang memadukan pembelajaran agama, pembinaan Al-Qur’an dan ibadah, lingkungan belajar yang ramah anak, serta pengembangan karakter dan prestasi peserta didik melalui 10 program unggulan:</p><ol class="welcome-program-list"><li>Pembelajaran Agama yang Lebih Mendalam</li><li>Tahsin Al-Qur’an</li><li>Tahfiz Al-Qur’an</li><li>Penguatan Bacaan Salat</li><li>Pembiasaan Ibadah</li><li>Lingkungan Ramah Anak</li><li>Pendampingan Guru Wali</li><li>Pembelajaran Digital</li><li>Pendidikan Karakter</li><li>Pengembangan Prestasi</li></ol></div>
-        <div class="news-preview" id="berita"><div class="section-heading"><div><h2>Berita &amp; Kegiatan</h2></div><a href="berita.html">Lihat Semua →</a></div>
-          <div class="news-grid">
-            <article class="news-card"><div class="news-image"><img src="assets/motion_photo_3538155625703233079.jpg" alt="Upacara peringatan Hari Pramuka ke-65 Tahun 2026 di SMP Islam Al-Wasi'"><span class="date-box">14<small>AGU</small></span></div><div class="news-body"><small>Kegiatan Sekolah · 2026</small><h3>SMP Islam Al-Wasi' Peringati Hari Pramuka ke-65 dengan Upacara dan Parade Semaphore</h3><p>Peringatan perdana Hari Pramuka di sekolah berlangsung melalui upacara dan parade semaphore siswa.</p><a href="berita-hari-pramuka-65-2026.html">Baca Selengkapnya →</a></div></article>
-          </div>
-        </div>
-      </div>
+    <section class="lp" id="berita">
+      <div class="section-heading"><div><h2>Berita &amp; Kegiatan</h2></div><a href="berita.html">Lihat Semua →</a></div>
+      <a href="berita-hari-pramuka-65-2026.html" style="display:block;text-decoration:none">
+        <img class="lp-photo" src="assets/motion_photo_3538155625703233079.jpg" alt="Upacara peringatan Hari Pramuka ke-65 di SMP Islam Al-Wasi’" style="aspect-ratio:4/3;object-fit:cover">
+        <p style="margin-top:10px">14 Agustus 2026</p>
+        <p style="color:#12302a;font-weight:700">SMP Islam Al-Wasi’ Peringati Hari Pramuka ke-65 dengan Upacara dan Parade Semaphore</p>
+      </a>
     </section>
-
   </main>
+
+  <div class="lp-stick"><a class="lp-btn" href="spmb.html">Daftar sekarang</a></div>
+
   <footer id="kontak" class="footer">
     <div class="container footer-grid">
       <div class="footer-contact">
