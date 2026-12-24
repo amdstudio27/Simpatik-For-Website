@@ -19,4 +19,6 @@ const label=document.querySelector(".hero-copy .eyebrow");if(label){label.classN
 const actions=document.querySelector(".hero-actions");if(actions){actions.innerHTML='<a class="btn btn-primary" href="spmb.html">Daftar Sekarang <b>→</b></a>'}
 const year=document.querySelector(".admission-card>span:not(.admission-icon)");if(year){year.textContent="Tahun Ajaran 2027/2028"}
 /* Akademik tidak lagi menjadi menu (halamannya tetap disimpan) */
-document.querySelectorAll('.main-nav a[href="akademik.html"]').forEach(a=>a.remove())})();
+document.querySelectorAll('.main-nav a[href="akademik.html"]').forEach(a=>a.remove());
+/* Bilah browser di HP berwarna putih */
+document.querySelector('meta[name="theme-color"]')?.setAttribute("content","#ffffff")})();
