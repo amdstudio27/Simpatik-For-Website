@@ -28,6 +28,12 @@
     .lp-stick{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
     @media(max-width:800px){body{padding-bottom:76px}}
     @media(min-width:801px){.lp-stick{display:none}}
+    /* Efek muncul saat di-scroll */
+    main{overflow-x:hidden}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.from-left{transform:translateX(-48px)}
+    .reveal.from-right{transform:translateX(48px)}
+    .reveal.shown{opacity:1;transform:none}
   </style>
 </head>
 <body>
@@ -120,5 +126,24 @@
       <span>© <span data-year></span> SMP Islam Al-Wasi’. Hak cipta dilindungi.</span>
     </div>
   </footer>
+  <script>
+    // Banner paling atas tidak dianimasikan. Tanpa dukungan browser atau jika animasi dimatikan, semua langsung tampil.
+    (() => {
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('shown'); observer.unobserve(entry.target); }
+      }), { threshold: 0.1 });
+      const add = (selector, direction) => document.querySelectorAll(selector).forEach((element, index) => {
+        element.classList.add('reveal');
+        const side = direction === 'alternate' ? (index % 2 ? 'from-right' : 'from-left') : direction;
+        if (side) element.classList.add(side);
+        observer.observe(element);
+      });
+      add('main .lp h2, #school-photo p, .lp-band, #berita a[style]');
+      add('.lp-programs li', 'alternate');
+      add('.lp-photos img', 'alternate');
+      add('#school-photo .lp-photo', 'from-left');
+    })();
+  </script>
 </body>
 </html>
