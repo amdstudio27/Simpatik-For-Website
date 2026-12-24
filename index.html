@@ -46,7 +46,6 @@
       <nav id="main-nav" class="main-nav">
         <a class="active" href="index.html">Beranda</a>
         <a href="profil.html">Profil Sekolah</a>
-        <a href="akademik.html">Akademik⌄</a>
         <a href="profil.html#guru">Guru &amp; GTK</a>
         <a href="berita.html">Berita &amp; Pengumuman</a>
         <a href="galeri.html">Galeri</a>
@@ -65,7 +64,9 @@
     </section>
 
     <section class="lp" id="program">
-      <h2>10 program unggulan</h2>
+      <h2>Mengapa Al-Wasi’?</h2>
+      <p>Karena kami memadukan <b>Kurikulum Nasional</b> dengan <b>Kurikulum Islam Al-Wasi’</b>. Setiap siswa mendapat pendampingan dari guru yang berkompeten dalam pelajaran, bacaan Al-Qur’an, ibadah, dan pembentukan karakter.</p>
+      <p style="margin:12px 0 16px">Semuanya terangkum dalam <b>10 program unggulan</b> kami:</p>
       <ol class="lp-programs">
         <li><b>Agama lebih mendalam</b><span>Fondasi ilmu dan akidah</span></li>
         <li><b>Tahsin Al-Qur’an</b><span>Membaca dengan benar</span></li>
@@ -82,8 +83,6 @@
 
     <section class="lp" id="school-photo">
       <img class="lp-photo" src="assets/unnamed.webp" alt="Gedung SMP Islam Al-Wasi’">
-      <h2 style="margin-top:20px">Mengapa Al-Wasi’?</h2>
-      <p>Pembelajaran agama dan umum berjalan bersama, dengan Al-Qur’an, ibadah, dan karakter dibiasakan di lingkungan yang ramah anak.</p>
       <div class="lp-photos"><img src="assets/IMG_20261222_193125.jpg" alt="Pembelajaran di kelas"><img src="assets/IMG-20260814-WA0010.jpg" alt="Kegiatan Pramuka"></div>
     </section>
 
@@ -139,7 +138,7 @@
         if (side) element.classList.add(side);
         observer.observe(element);
       });
-      add('main .lp h2, #school-photo p, .lp-band, #berita a[style]');
+      add('main .lp h2, #program > p, .lp-band, #berita a[style]');
       add('.lp-programs li', 'alternate');
       add('.lp-photos img', 'alternate');
       add('#school-photo .lp-photo', 'from-left');
