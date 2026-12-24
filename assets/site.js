@@ -17,4 +17,6 @@ style.textContent+='.hero-copy .psb-label{display:flex;flex-direction:column;ali
 document.head.append(font,style);
 const label=document.querySelector(".hero-copy .eyebrow");if(label){label.className="psb-label";label.innerHTML='<span>Selamat Datang di</span><strong>Portal SMP Islam Al-Wasi\u2019</strong>'}
 const actions=document.querySelector(".hero-actions");if(actions){actions.innerHTML='<a class="btn btn-primary" href="spmb.html">Daftar Sekarang <b>→</b></a>'}
-const year=document.querySelector(".admission-card>span:not(.admission-icon)");if(year){year.textContent="Tahun Ajaran 2027/2028"}})();
+const year=document.querySelector(".admission-card>span:not(.admission-icon)");if(year){year.textContent="Tahun Ajaran 2027/2028"}
+/* Akademik tidak lagi menjadi menu (halamannya tetap disimpan) */
+document.querySelectorAll('.main-nav a[href="akademik.html"]').forEach(a=>a.remove())})();
