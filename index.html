@@ -32,6 +32,14 @@
     .lp-band{background:#075b43;border-radius:22px;padding:24px}
     .lp .lp-band h2{color:#fff}.lp .lp-band p{color:#d5e8e0}
     .lp-band .lp-btn{background:#fff;color:#075b43}
+    .lp-location-section{background:linear-gradient(180deg,#eaf6ef 0%,#dcefe3 100%);padding:54px 0}
+    .lp-location-card{background:#075b43;border-radius:22px;padding:26px;color:#fff;box-shadow:0 16px 45px rgba(5,73,50,.12)}
+    .lp-location-card h2{color:#fff;margin-bottom:8px}
+    .lp-location-card p{color:#d5e8e0;margin-bottom:18px}
+    .lp-location-map{overflow:hidden;border:4px solid rgba(255,255,255,.22);border-radius:16px;background:#fff}
+    .lp-location-map iframe{display:block;width:100%;height:340px;border:0}
+    .lp-location-action{display:inline-flex;margin-top:16px;padding:12px 18px;border-radius:24px;background:#fff;color:#075b43;font-weight:800;text-decoration:none}
+    @media(max-width:600px){.lp-location-section{padding:36px 0}.lp-location-card{padding:20px}.lp-location-map iframe{height:280px}}
     .lp-stick{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
     @media(max-width:800px){body{padding-bottom:76px}}
     @media(min-width:801px){.lp-stick{display:none}}
@@ -115,6 +123,25 @@
         <p style="margin-top:10px">14 Agustus 2026</p>
         <p style="color:#12302a;font-weight:700">SMP Islam Al-Wasi’ Peringati Hari Pramuka ke-65 dengan Upacara dan Parade Semaphore</p>
       </a>
+    </section>
+
+    <section class="lp-location-section" id="lokasi-sekolah" aria-labelledby="lokasi-sekolah-title">
+      <div class="lp">
+        <div class="lp-location-card">
+          <h2 id="lokasi-sekolah-title">Lokasi Sekolah</h2>
+          <p>Temukan lokasi SMP Islam Al-Wasi’ di Google Maps.</p>
+          <div class="lp-location-map">
+            <iframe
+              src="https://www.google.com/maps?q=-5.0164960,119.4774137&z=16&output=embed"
+              title="Peta lokasi SMP Islam Al-Wasi’"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a class="lp-location-action" href="https://www.google.com/maps/search/?api=1&query=-5.0164960%2C119.4774137" target="_blank" rel="noopener noreferrer">Buka di Google Maps →</a>
+        </div>
+      </div>
     </section>
   </main>
 
